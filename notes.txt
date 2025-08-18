@@ -1,0 +1,10 @@
+php = hypertext preprocessor -> current
+php = personal home page -> old 
+
+PHP CLASSIFICATION -
+ 1. OOP(Object Oriented Program)
+ 2. Backend 
+ 3. Can communicate with server  directly
+
+ variable writing system is '$'
+ 
